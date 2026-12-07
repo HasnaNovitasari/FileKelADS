@@ -9,6 +9,9 @@ from __future__ import annotations
 
 from pathlib import Path
 
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "data" if (BASE_DIR / "data").exists() else BASE_DIR
+
 import numpy as np
 import pandas as pd
 from scipy.stats import chi2_contingency
