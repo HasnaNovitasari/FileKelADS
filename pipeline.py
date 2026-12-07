@@ -16,10 +16,6 @@ import numpy as np
 import pandas as pd
 from scipy.stats import chi2_contingency
 
-BASE = Path(__file__).resolve().parent
-DATA_DIR = BASE / "data" if (BASE / "data").exists() else BASE
-RESULTS_DIR = BASE / "results"
-
 TABLES = ["Transaction", "User", "Item", "Mode", "Type", "Continent", "Region", "Country", "City"]
 WILAYAH = ["Bali", "Malang", "Yogyakarta"]
 MODE_ORDER = ["Couples", "Family", "Friends", "Solo", "Business"]
