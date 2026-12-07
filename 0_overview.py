@@ -91,20 +91,20 @@ RMS = [
     ("RM 1", "Karakteristik & performa objek di tiga wilayah",
      f"Malang rating tertinggi ({fds.loc['Malang', 'rating_mean']:.2f}), Yogyakarta terendah ({fds.loc['Yogyakarta', 'rating_mean']:.2f}). "
      "Populer tidak selalu dinilai tinggi: Kuta Beach (3,41) dan Yogyakarta Palace (3,50) ramai tetapi ber-rating rendah.",
-     "views/2_rm1.py"),
+     "2_rm1.py"),
     ("RM 2", "Preferensi berdasarkan jenis perjalanan",
      f"Bali didominasi Couples; Malang & Yogyakarta didominasi Friends. Di Bali, Waterbom condong ke keluarga (Affinity 2,10) "
-     f"dan Nusa Dua ke bisnis (3,89); V = {D['Cramers_V']:.3f}.", "views/3_rm2.py"),
+     f"dan Nusa Dua ke bisnis (3,89); V = {D['Cramers_V']:.3f}.", "3_rm2.py"),
     ("RM 3", "Keterkaitan karakteristik wisatawan dengan objek",
      f"Asal geografis berkaitan dengan pilihan destinasi (V = {A['Cramers_V']:.3f}, sedang): 98,9% wisatawan Australia & Oceania "
-     "ke Bali, 12,3% wisatawan Indonesia ke Malang.", "views/4_rm3.py"),
+     "ke Bali, 12,3% wisatawan Indonesia ke Malang.", "4_rm3.py"),
     ("RM 4", "Karakteristik yang berasosiasi dengan rating tinggi",
      f"Objek jauh lebih menentukan (AUC {mc.loc['2. Objek wisata saja', 'CV_AUC']:.3f}) daripada profil wisatawan "
      f"(AUC {mc.loc['1. Wisatawan saja', 'CV_AUC']:.3f}). Pada objek yang sama, wisatawan mancanegara OR 0,57–0,69 vs Indonesia.",
-     "views/5_rm4.py"),
+     "5_rm4.py"),
     ("RM 5", "Strategi pengembangan tiap wilayah",
      "Bali: jaga unggulan & perbaiki pantai ramai, uji paket Uluwatu–Tanah Lot. Malang: pasar domestik, Bromo & Semeru. "
-     "Yogyakarta: perbaiki Yogyakarta Palace & Malioboro, promosikan Jomblang Cave.", "views/6_rm5.py"),
+     "Yogyakarta: perbaiki Yogyakarta Palace & Malioboro, promosikan Jomblang Cave.", "6_rm5.py"),
 ]
 cols = st.columns(5, gap="small")
 for col, (n_, q, a, page) in zip(cols, RMS):
